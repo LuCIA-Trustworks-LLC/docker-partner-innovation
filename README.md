@@ -95,9 +95,4 @@ Do not create a code release tag for this documentation-only starter. After the 
 - Do not store account passwords, API keys, recovery codes, customer data, or partner-confidential material in public files or build artifacts.
 - Do not add a license that grants rights over Docker or other third-party materials. License LuCIA-authored content separately only after an explicit decision.
 
-## Docker パートナー向け公式資料
 
-| 文書 | Docker公式PDF |
-| --- | --- |
-| 認定再販契約書 | [Docker Reseller Agreement - Authorized Partner](https://www.docker.com/app/uploads/2023/07/Docker_Authorized_Reseller_Agreement.pdf) |
-| パートナー行動規範 | [Docker Mariner Channel Partner Program Code of Conduct](https://www.docker.com/app/uploads/2023/07/Partner_Code_of_Conduct.pdf) |
