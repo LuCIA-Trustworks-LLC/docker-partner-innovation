@@ -30,6 +30,12 @@ LuCIA Trustworks is preparing a proof of concept for teams that want AI agents t
 - Organizations that want to compare AI providers without handing policy authority to a provider.
 - Startups preparing a controlled demonstration before a broader deployment decision.
 
+## Docker products for AI agent workflows
+
+Docker provides products and tools that can support agent development, isolated execution, MCP tool connections, local model workflows, image distribution, and container security.
+
+Browse the [Docker product reference catalog](products/README.md). Each product has its own folder and copy-ready Markdown page with the official Docker documentation link at the top.
+
 ## A practical first step
 
 We can discuss one narrow workflow, the data it may use, the actions it must never take, and the evidence a reviewer needs. The first demonstration is designed around synthetic inputs and a fixed test operation. Any broader pilot would need a separately agreed scope, data handling plan, and acceptance criteria.
@@ -81,6 +87,10 @@ Do not create a code release tag for this documentation-only starter. After the 
 │   ├── partner-proposal.md
 │   ├── partner-documents.md
 │   └── repository-setup.md
+├── products/
+│   ├── README.md
+│   └── <product-name>/
+│       └── README.md
 ├── knowledge/
 │   └── README.md
 └── legal/
