@@ -2,6 +2,10 @@
 
 This catalog highlights Docker products and tools that can support building, running, connecting, distributing, and securing AI agent workflows. Each product folder contains a copy-ready introduction with the official Docker documentation link at the top.
 
+## Agent execution isolation
+
+- [Docker Sandboxes](docker-sandboxes/README.md) — [Official docs](https://docs.docker.com/ai/sandboxes/) — isolated environments for AI coding agents
+
 ## Build and run
 
 - [Docker Desktop](docker-desktop/README.md) — [Official docs](https://docs.docker.com/desktop/)
@@ -11,10 +15,9 @@ This catalog highlights Docker products and tools that can support building, run
 - [Docker Build Cloud](docker-build-cloud/README.md) — [Official docs](https://docs.docker.com/build-cloud/)
 - [Docker Hub](docker-hub/README.md) — [Official docs](https://docs.docker.com/docker-hub/)
 
-## Agent development and execution
+## Agent development and model workflows
 
 - [Docker Agent](docker-agent/README.md) — [Official docs](https://docs.docker.com/ai/docker-agent/)
-- [Docker Sandboxes](docker-sandboxes/README.md) — [Official docs](https://docs.docker.com/ai/sandboxes/)
 - [Docker Agentic Platform](docker-agentic-platform/README.md) — [Official docs](https://docs.docker.com/agentic-platform) — experimental
 - [Docker Model Runner](docker-model-runner/README.md) — [Official docs](https://docs.docker.com/ai/model-runner/)
 - [Docker Skills](docker-skills/README.md) — [Official docs](https://docs.docker.com/ai/skills/)
