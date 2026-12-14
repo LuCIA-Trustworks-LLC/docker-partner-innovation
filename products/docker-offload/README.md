@@ -4,9 +4,7 @@
 
 ## Copy-ready product introduction
 
-> Docker Offload is a managed service for building and running containers on Docker-managed cloud infrastructure using familiar Docker CLI and Compose workflows. Cloud sandboxes can preserve containers, images, and volumes while paused.
-
-Docker Offload is a managed service for building and running containers on Docker-managed cloud infrastructure using familiar Docker CLI and Compose workflows. Cloud sandboxes can preserve containers, images, and volumes while paused.
+> Docker Offload lets developers build and run containers on Docker-managed cloud infrastructure using familiar Docker CLI and Compose workflows.
 
 ## Why it matters for agent workflows
 
