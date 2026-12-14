@@ -4,13 +4,11 @@
 
 ## Copy-ready product introduction
 
-> Docker AI Governance provides policy controls for Docker Sandboxes, from local network rules to organization-level policies for network access, filesystem mounts, and MCP servers. Administrators can review policy decisions through audit logs. Organization-level features require an AI Governance plan.
-
-Docker AI Governance provides policy controls for Docker Sandboxes, from local network rules to organization-level policies for network access, filesystem mounts, and MCP servers. Administrators can review policy decisions through audit logs. Organization-level features require an AI Governance plan.
+> Docker AI Governance helps teams define and audit what AI agents running in Docker Sandboxes can access, including network destinations, filesystem mounts, and MCP servers.
 
 ## Why it matters for agent workflows
 
-An isolated sandbox defines where an agent runs; governance defines which resources that sandbox can reach. Docker AI Governance can help organizations set and review network, filesystem, and MCP access rules for eligible sandbox workflows.
+An isolated sandbox defines where an agent runs; governance defines which resources that sandbox can reach. Local policies let developers manage network rules, while organization-level governance can centrally manage network, filesystem, and MCP policies and review decisions through audit logs. Organization-level governance requires an AI Governance plan.
 
 ## Project context
 
