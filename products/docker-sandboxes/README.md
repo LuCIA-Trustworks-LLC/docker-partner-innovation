@@ -4,11 +4,11 @@
 
 ## Copy-ready product introduction
 
-> Docker Sandboxes provides isolated environments for running AI coding agents locally or in Docker-managed cloud infrastructure. The sandbox supplies the execution boundary; agent tools and model providers are configured separately.
+> Docker Sandboxes gives AI coding agents isolated environments to work in, locally or on Docker-managed cloud infrastructure. It helps teams provide agents with a defined place to run while keeping the agent workflow separate from the host environment.
 
-## How it can support AI agent workflows
+## Why it matters for agent workflows
 
-Docker Sandboxes provides isolated environments for running AI coding agents locally or in Docker-managed cloud infrastructure. The sandbox supplies the execution boundary; agent tools and model providers are configured separately. This can help teams make container-related setup, execution, or image review part of an agent development workflow.
+An agent that writes code or runs tools needs a controlled execution environment. Docker Sandboxes is Docker's product for running AI coding agents in isolated sandboxes on a developer's machine or Docker-managed cloud infrastructure. The official documentation describes the supported setup and controls for each environment.
 
 ## Project context
 
