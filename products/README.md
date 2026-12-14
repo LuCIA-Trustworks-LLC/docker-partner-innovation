@@ -1,7 +1,37 @@
-# Docker product references
+# Docker products for AI agent workflows
 
-This directory contains copy-ready product introductions that link directly to the corresponding official Docker documentation.
+This catalog highlights Docker products and tools that can support building, running, connecting, distributing, and securing AI agent workflows. Each product folder contains a copy-ready introduction with the official Docker documentation link at the top.
 
-- [Dockerfile](dockerfile/README.md) — [Official Dockerfile reference](https://docs.docker.com/reference/dockerfile/)
+## Build and run
 
-Each product page keeps its official documentation link at the top so it is easy to open, review, and reuse the Markdown.
+- [Docker Desktop](docker-desktop/README.md) — [Official docs](https://docs.docker.com/desktop/)
+- [Docker Engine](docker-engine/README.md) — [Official docs](https://docs.docker.com/engine/)
+- [Dockerfile](dockerfile/README.md) — [Official reference](https://docs.docker.com/reference/dockerfile/)
+- [Docker Compose](docker-compose/README.md) — [Official docs](https://docs.docker.com/compose/)
+- [Docker Build Cloud](docker-build-cloud/README.md) — [Official docs](https://docs.docker.com/build-cloud/)
+- [Docker Hub](docker-hub/README.md) — [Official docs](https://docs.docker.com/docker-hub/)
+
+## Agent development and execution
+
+- [Docker Agent](docker-agent/README.md) — [Official docs](https://docs.docker.com/ai/docker-agent/)
+- [Docker Sandboxes](docker-sandboxes/README.md) — [Official docs](https://docs.docker.com/ai/sandboxes/)
+- [Docker Agentic Platform](docker-agentic-platform/README.md) — [Official docs](https://docs.docker.com/agentic-platform) — experimental
+- [Docker Model Runner](docker-model-runner/README.md) — [Official docs](https://docs.docker.com/ai/model-runner/)
+- [Docker Skills](docker-skills/README.md) — [Official docs](https://docs.docker.com/ai/skills/)
+
+## MCP tools and connectors
+
+- [Docker MCP Catalog and Toolkit](docker-mcp-catalog-toolkit/README.md) — [Official docs](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) — beta
+- [Docker MCP Gateway](docker-mcp-gateway/README.md) — [Official docs](https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/)
+- [Docker Hub MCP Server](docker-hub-mcp-server/README.md) — [Official docs](https://docs.docker.com/docker-hub/mcp-server/)
+
+## Image security and supply chain
+
+- [Docker Scout](docker-scout/README.md) — [Official docs](https://docs.docker.com/scout/)
+- [Docker Hardened Images](docker-hardened-images/README.md) — [Official docs](https://docs.docker.com/dhi/)
+
+## Reuse
+
+Open a product page and copy its **Copy-ready product introduction** into the relevant product page or partner material. The linked Docker documentation is the source of truth for current features, availability, and terms.
+
+This repository is independently maintained by LuCIA Trustworks. It does not claim Docker endorsement, certification, or product integration.
